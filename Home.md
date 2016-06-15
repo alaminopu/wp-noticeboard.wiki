@@ -5,6 +5,7 @@
 Using shortcode is very simple.  The default shortcode will show recent 5 posts. 
 
 _**Example: **_
+
 `[wp-noticeboard]`
 
 ## Shortcode Arguments
@@ -16,7 +17,9 @@ There are two arguments created for the shortcode.
 _**Example:**_
 
 `[wp-noticeboard number='2']`
+
 `[wp-noticeboard category='cse']`
+
 `[wp-noticeboard number='2' category='ece']`
 
 Use category slug as the value of category arguments. 
